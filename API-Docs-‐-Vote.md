@@ -145,22 +145,100 @@
 ```json
 {
     "success": true,
-    "voteInfo": {
-        "voteId": "039c0aa8-f81b-4410-8e32-08ca641632b9",
-        "voteIntro": "애완동물",
-        "voteCount": 12,
-        "endAt": "2024-07-20T11:00:00",
-        "voteItemCount": 0,
-        "voteItemContent": "강아지가 귀여울까?"
-    },
-    "message": "투표 조회 성공"
+    "voteList": [
+        {
+            "voteId": "9e54be08-c1dc-4055-b28b-6dc85743b0f2",
+            "voteIntro": "음식",
+            "voteCount": 10,
+            "voteItemCount": 6,
+            "voteItemContent": "육회",
+            "endAt": "2024-07-18T01:38:44.736476"
+        },
+        {
+            "voteId": "d444569f-a84c-46a6-b20f-776e1a221650",
+            "voteIntro": "애완동물",
+            "voteCount": 3,
+            "voteItemCount": 2,
+            "voteItemContent": "고양이가 귀여울까?",
+            "endAt": "2024-07-18T01:41:19.43173"
+        },
+        {
+            "voteId": "039c0aa8-f81b-4410-8e32-08ca641632b9",
+            "voteIntro": "게임",
+            "voteCount": 12,
+            "voteItemCount": 0,
+            "voteItemContent": "롤",
+            "endAt": "2024-07-20T11:00:00"
+        },
+        {
+            "voteId": "3283e8a8-6597-4d69-91af-f88acfd4383e",
+            "voteIntro": "여행",
+            "voteCount": 0,
+            "voteItemCount": 0,
+            "voteItemContent": "바다",
+            "endAt": "2024-07-20T11:00:00"
+        }
+    ],
+    "message": "투표 전체 조회 성공"
 }
 ```
 - Response Failure Example
 ```json
 {
     "success": false,
-    "message": "투표 조회 시 DAO 검색 실패",
-    "voteInfo": null
+    "message": "투표 전체 조회 시 DAO 검색 실패",
+    "voteList": null
+}
+```
+
+
+### 5. Get My Vote All 
+**\- 내가 만든 투표 전체 조회**
+
+- **Endpoint:** /vote/all/user/{userId}
+- **Method:** `GET`
+- **Request:** : None
+- **Response:**
+  - `success` : Boolean
+  - `message` : String
+  - `voteList` : Vote(voteId, voteIntro, voteCount, endAt, voteItemCount, voteItemContent)
+    - `voteId` : UUID 
+    - `voteIntro` : String
+    - `voteCount` : Integer
+    - `endAt` : LocalDateTime
+    - `voteItemCount` : Integer
+    - `voteItemContent` : String
+- **Response Example:**
+- Response Success Example
+```json
+{
+    "success": true,
+    "voteList": [
+        {
+            "voteId": "9e54be08-c1dc-4055-b28b-6dc85743b0f2",
+            "voteIntro": "음식",
+            "voteCount": 10,
+            "voteItemCount": 6,
+            "voteItemContent": "육회",
+            "endAt": "2024-07-18T01:38:44.736476"
+        },
+        {
+            "voteId": "d444569f-a84c-46a6-b20f-776e1a221650",
+            "voteIntro": "애완동물",
+            "voteCount": 3,
+            "voteItemCount": 2,
+            "voteItemContent": "고양이가 귀여울까?",
+            "endAt": "2024-07-18T01:41:19.43173"
+        },
+    ],
+    "message": "내가 만든 투표 전체 조회 성공"
+}
+```
+- Response Failure Example
+```json
+{
+    "success": false,
+    "message": "내가 만든 투표 전체 조회 시 DAO 검색 실패",
+    "voteList": null
 }
 ```
