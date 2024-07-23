@@ -284,7 +284,7 @@
 ```
 
 
-### 7. Get Vote Result
+### 6. Get Vote Result
 **\- 투표 결과 조회**
 
 - **Endpoint:** /vote/{voteId}
@@ -316,7 +316,7 @@
 }
 ```
 
-### 6. Get Vote Detail
+### 7. Get Vote Detail
 **\- 투표 세부사항 조회**
 
 - **Endpoint:** /vote/{voteId}/user/{userId}
