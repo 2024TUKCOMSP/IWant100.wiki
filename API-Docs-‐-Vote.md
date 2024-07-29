@@ -9,7 +9,6 @@
   - `userId` : UUID
   - `voteIntro` : String
   - `isDuplication` : Boolean
-  - `isAnoymous` : Boolean
   - `endAt` : LocalDateTime 
   - `voteItemList` : VoteItem(voteItemContent)
     - `voteItemContent` : String 
@@ -19,7 +18,6 @@
     "userId" : "3e3395b1-8326-4768-a27c-cd16b2e04e81",
     "voteIntro" : "애완동물",
     "isDuplication" : true,
-    "isAnonymous" : true,
     "endAt": "2024-07-20T11:00:00",
     "voteItemList": ["강아지가 귀여울까?","고양이가 귀여울까?"]
 }
