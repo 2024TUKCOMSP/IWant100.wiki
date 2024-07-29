@@ -101,13 +101,12 @@
 - **Response:**
   - `success` : Boolean
   - `message` : String
-  - `voteInfo` : Vote(voteId, voteIntro, endAt, voteCount, isDuplication, isAnoymous, voteItemList)
+  - `voteInfo` : Vote(voteId, voteIntro, endAt, voteCount, isDuplication, voteItemList)
     - `voteId` : UUID 
     - `voteIntro` : String
     - `endAt` : LocalDateTime
     - `voteCount` : Integer
     - `isDuplication` : Boolean
-    - `isAnoymous` : Boolean
     - `voteList` : VoteItem(voteItemId, voteItemContent)
       - `voteItemId` : UUID
       - `voteItemContent` : String
