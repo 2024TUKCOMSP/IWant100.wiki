@@ -3,7 +3,7 @@
 ### 1. Save Vote Content
 **\- 투표하기**
 
-- **Endpoint:** /vote/do
+- **Endpoint:** /vote-content
 - **Method:** `POST`
 - **Request:** 
   - `userId` : UUID
@@ -44,7 +44,7 @@
 ### 2. Get Vote Content Result
 **\- 투표 결과 조회**
 
-- **Endpoint:** /vote/{voteId}
+- **Endpoint:** /vote-content/vote/{voteId}
 - **Method:** `GET`
 - **Request:** : None
 - **Response:**
@@ -95,7 +95,7 @@
 ### 3. Get Vote Content
 **\- 투표 세부사항 조회**
 
-- **Endpoint:** /vote/{voteId}/user/{userId}
+- **Endpoint:** /vote-content/vote/{voteId}/user/{userId}
 - **Method:** `GET`
 - **Request:** : None
 - **Response:**
